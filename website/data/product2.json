@@ -1,0 +1,50 @@
+
+{
+  "id": "daily-brew-coffee-beans",
+  "name": "Daily Brew Premium Coffee Beans",
+  "subtitle": "Rich aroma and a smooth coffee experience",
+  "size": "250g pack",
+  "price": 450,
+  "mrp": 500,
+  "currency": "₹",
+  "benefits": [
+    "Rich coffee aroma",
+    "Suitable for home brewing",
+    "Freshly packed",
+    "Perfect for coffee lovers"
+  ],
+  "ingredients": [
+    "100% coffee beans"
+  ],
+  "serving": "Grind the beans according to your brewing method and prepare your favourite coffee.",
+  "faqs": [
+    {
+      "question": "What is the pack size?",
+      "answer": "This pack contains 250g of coffee beans."
+    },
+    {
+      "question": "How should I store the beans?",
+      "answer": "Store in an airtight container away from sunlight."
+    },
+    {
+      "question": "Can I grind these beans?",
+      "answer": "Yes. Grind them according to your preferred brewing method."
+    },
+    {
+      "question": "What can I make with these beans?",
+      "answer": "You can use them to prepare different types of coffee depending on your brewing equipment."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Customer 3",
+      "rating": 5,
+      "comment": "Lovely aroma and flavour."
+    },
+    {
+      "name": "Customer 4",
+      "rating": 4,
+      "comment": "Good coffee beans for everyday brewing."
+    }
+  ]
+}

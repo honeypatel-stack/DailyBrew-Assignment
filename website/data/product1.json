@@ -1,0 +1,51 @@
+
+{
+  "id": "daily-brew-classic",
+  "name": "Daily Brew Classic Cold Brew",
+  "subtitle": "Smooth, refreshing and naturally brewed coffee",
+  "size": "200ml × 6 bottles",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "benefits": [
+    "Smooth and refreshing taste",
+    "Ready to drink",
+    "Made with quality coffee beans",
+    "Perfect for serving chilled"
+  ],
+  "ingredients": [
+    "Coffee",
+    "Water"
+  ],
+  "serving": "Serve chilled over ice. Add milk or water according to your taste.",
+  "faqs": [
+    {
+      "question": "What is cold brew coffee?",
+      "answer": "Cold brew coffee is made by steeping coffee grounds in cold water for an extended period."
+    },
+    {
+      "question": "How should I serve it?",
+      "answer": "Serve chilled over ice. You can also add milk or water."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep refrigerated according to the product label."
+    },
+    {
+      "question": "How much coffee is included?",
+      "answer": "This pack contains six 200ml bottles."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Customer 1",
+      "rating": 5,
+      "comment": "Smooth taste and very refreshing."
+    },
+    {
+      "name": "Customer 2",
+      "rating": 4,
+      "comment": "Convenient and easy to enjoy chilled."
+    }
+  ]
+}

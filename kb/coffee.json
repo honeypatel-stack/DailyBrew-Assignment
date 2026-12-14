@@ -1,0 +1,78 @@
+
+[
+  {
+    "id": "kb-001",
+    "topic": "storage",
+    "text": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening."
+  },
+  {
+    "id": "kb-002",
+    "topic": "brewing",
+    "text": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain."
+  },
+  {
+    "id": "kb-003",
+    "topic": "health-safety",
+    "text": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice."
+  },
+  {
+    "id": "kb-004",
+    "topic": "orders",
+    "text": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. For order status, ask for the order number and hand over to the support team."
+  },
+  {
+    "id": "kb-005",
+    "topic": "caffeine",
+    "text": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One cup of our instant coffee has about 60 mg."
+  },
+  {
+    "id": "kb-006",
+    "topic": "products",
+    "text": "Daily Brew sells cold brew coffee, coffee beans and instant coffee."
+  },
+  {
+    "id": "kb-007",
+    "topic": "brewing",
+    "text": "Serve cold brew chilled over ice. Add milk or water according to taste."
+  },
+  {
+    "id": "kb-008",
+    "topic": "storage",
+    "text": "Keep unopened cold brew refrigerated according to the product label."
+  },
+  {
+    "id": "kb-009",
+    "topic": "orders",
+    "text": "Customers should contact the support team for refunds, cancellations and order changes."
+  },
+  {
+    "id": "kb-010",
+    "topic": "offers",
+    "text": "Customers should check the official Daily Brew website for currently available discounts and offers."
+  },
+  {
+    "id": "kb-011",
+    "topic": "products",
+    "text": "Coffee beans are available in 250 gram packs."
+  },
+  {
+    "id": "kb-012",
+    "topic": "brewing",
+    "text": "Use coarse-ground coffee for homemade cold brew."
+  },
+  {
+    "id": "kb-013",
+    "topic": "caffeine",
+    "text": "Caffeine sensitivity differs between individuals. Customers concerned about caffeine should consult their healthcare professional."
+  },
+  {
+    "id": "kb-014",
+    "topic": "products",
+    "text": "Instant coffee can be prepared by mixing it with hot water and stirring until dissolved."
+  },
+  {
+    "id": "kb-015",
+    "topic": "support",
+    "text": "If the knowledge base does not contain an answer, Brew Buddy should say it is unsure and offer to connect the customer to support."
+  }
+]
