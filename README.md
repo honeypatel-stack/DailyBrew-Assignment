@@ -128,7 +128,7 @@ These are estimated paid-tier costs, not actual charges.
 - Connect a real order-management system.
 - Add more customer questions and knowledge-base entries.
 - Improve multilingual support.
-- Complete and integrate the responsive product website.
+- Enhance the responsive product website with real product images and additional features.
 
 ## Security
 
